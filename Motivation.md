@@ -5,4 +5,6 @@ This project is meant to be a stepping stone for putting a reinforcement learnin
 
 Current Progress:
 
-Using this robot
+This repo
+
+and [modified champ repo](https://github.com/dean4ta/champ_rl_experiments)
